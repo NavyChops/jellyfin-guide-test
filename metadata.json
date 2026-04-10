@@ -1,0 +1,5 @@
+{
+  "name": "Jellyfin TV Guide",
+  "description": "A cinematic TV Guide for your Jellyfin library with genre-based channels and AI-enriched metadata.",
+  "requestFramePermissions": []
+}
